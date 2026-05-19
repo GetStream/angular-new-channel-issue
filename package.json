@@ -22,7 +22,7 @@
     "@types/ws": "^8.5.4",
     "ngx-popperjs": "^14.1.8",
     "rxjs": "~7.5.0",
-    "stream-chat": "8.10.1",
+    "stream-chat": "8.60.0",
     "stream-chat-angular": "4.16.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.11.4"
